@@ -135,7 +135,7 @@ I did an 'addEventListener' to rotate my arrow. WooHoo! (Stack Overflow--You sho
 
 ***
 ### 07/05/2021
-Took a break to complete a Codepen challenge. I keep learning from this project about SASS and nesting. I referred to zuohlizhu's frontendmentor challenges for guidance. I ended up adding the photos as background images. 
+Took a break to complete a Codepen challenge. I keep learning from this project about SASS and nesting. I referred to zuohlizhu's Frontend Mentor challenges for guidance. I ended up adding the photos as background images. 
 
 ***
 ### 07/17/2021 
@@ -147,4 +147,4 @@ Learned a lot about using transform and translate to move elements along the x a
 
 ***
 ### 08/12/2021
-I'm back. I took a break to work on the Calculator App. 
+I'm back. I took a break to work on the Calculator App. Today I am focusing on creating my screenshots and writing my README file. 
